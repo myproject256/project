@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    background-color: #2c3e50;
+}
+
+#Logo {
+    margin-bottom: 3%;
+    width: 20vw;
+
+}
+
+h1 {
+    font-size: 35px;
+    color: white;
+    font-family: "Protest Guerrilla", sans-serif;
+    margin-bottom: 2%;
+}
+
+#name {
+    color: rgb(0, 255, 0);
+    font-size: 55px;
+}
+
+#va {
+    color: rgb(255, 251, 0);
+    font-size: 50px;
+}
+
+#voice {
+    width: 170px;
+    display: none;
+}
+
+#btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 320px;
+    padding: 14px 24px;
+    margin: 20px auto;
+    background-color: #00633a;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0px 0px 20px 2px rgba(91, 180, 136, 0.616);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+}
+
+#btn:hover {
+    background-color: #000f52;
+    transform: translateY(-2px);
+    box-shadow: 0px 0px 20px 2px rgba(47, 71, 180, 0.699);
+}
+
+
+/* Large Desktops (1200px and above) */
+
+@media (min-width: 1200px) {
+    #Logo {
+        width: 18vw;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    #name {
+        font-size: 65px;
+    }
+
+    #va {
+        font-size: 60px;
+    }
+
+    #btn {
+        width: 340px;
+        font-size: 20px;
+    }
+}
+
+/* Desktops (992px to 1199px) */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    #Logo {
+        width: 22vw;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    #name {
+        font-size: 58px;
+    }
+
+    #va {
+        font-size: 52px;
+    }
+
+    #btn {
+        width: 320px;
+        font-size: 18px;
+    }
+}
+
+/* Tablets (768px to 991px) */
+
+@media (min-width: 768px) and (max-width: 991px) {
+    #Logo {
+        width: 30vw;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    #name {
+        font-size: 48px;
+    }
+
+    #va {
+        font-size: 42px;
+    }
+
+    #btn {
+        width: 280px;
+        font-size: 17px;
+    }
+}
+
+/* Phones (480px to 767px) */
+
+@media (min-width: 480px) and (max-width: 767px) {
+    #Logo {
+        width: 45vw;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    #name {
+        font-size: 38px;
+    }
+
+    #va {
+        font-size: 34px;
+    }
+
+    #btn {
+        width: 340px;
+        font-size: 16px;
+    }
+}
+
+/* Small Phones (below 480px) */
+
+@media (max-width: 479px) {
+    #Logo {
+        width: 60vw;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    #name {
+        font-size: 30px;
+    }
+
+    #va {
+        font-size: 28px;
+    }
+
+    #btn {
+        width: 300px;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
